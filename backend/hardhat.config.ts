@@ -7,6 +7,8 @@ import "hardhat-deploy";
 import "hardhat-gas-reporter";
 import type { HardhatUserConfig } from "hardhat/config";
 
+// Hardhat configuration for Encrypted Lucky Draw project
+
 const MNEMONIC =
 	process.env.MNEMONIC || "test test test test test test test test test test test junk";
 const INFURA_API_KEY = process.env.INFURA_API_KEY || "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz";
