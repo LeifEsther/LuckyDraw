@@ -4,6 +4,7 @@ import { useFhevm } from "../fhevm/useFhevm";
 import { GenericStringInMemoryStorage } from "../fhevm/GenericStringStorage";
 import { useLuckyDraw } from "../hooks/useLuckyDraw";
 
+// Main application panel types
 type Panel = "enter" | "results" | "admin";
 
 export function App() {
