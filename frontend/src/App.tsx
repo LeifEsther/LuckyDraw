@@ -115,6 +115,7 @@ export function App() {
 		return "#6b7280";
 	};
 
+	// Format Ethereum address for display (first 6 + last 4 chars)
 	const formatAddress = (addr: string) => {
 		if (!addr || addr === "-") return "-";
 		return `${addr.slice(0, 6)}...${addr.slice(-4)}`;
