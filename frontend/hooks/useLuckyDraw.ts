@@ -13,6 +13,7 @@ export type LuckyDrawInfo = {
 	abi: readonly any[];
 };
 
+// Get contract info based on chain ID
 function getLuckyDrawByChainId(chainId: number | undefined): LuckyDrawInfo {
 	if (!chainId) {
 		return { abi: EncryptedLuckyDrawABI.abi };

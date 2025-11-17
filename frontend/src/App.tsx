@@ -4,6 +4,7 @@ import { useFhevm } from "../fhevm/useFhevm";
 import { GenericStringInMemoryStorage } from "../fhevm/GenericStringStorage";
 import { useLuckyDraw } from "../hooks/useLuckyDraw";
 
+// Main application panel types
 type Panel = "enter" | "results" | "admin";
 
 export function App() {
@@ -114,6 +115,7 @@ export function App() {
 		return "#6b7280";
 	};
 
+	// Format Ethereum address for display (first 6 + last 4 chars)
 	const formatAddress = (addr: string) => {
 		if (!addr || addr === "-") return "-";
 		return `${addr.slice(0, 6)}...${addr.slice(-4)}`;
