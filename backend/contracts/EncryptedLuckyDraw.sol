@@ -10,6 +10,7 @@ import { EthereumConfig } from "@fhevm/solidity/config/ZamaConfig.sol";
 /// @dev Pattern and ACL granting follow Zama's official template style:
 ///      - Use FHE.fromExternal(...) with zk-proof for inputs
 ///      - Grant ACL using FHE.allowThis(...) and FHE.allow(..., msg.sender)
+///      - Updated to use latest FHEVM version for improved performance
 contract EncryptedLuckyDraw is EthereumConfig {
 	// --- Round state ---
 	address public owner;
